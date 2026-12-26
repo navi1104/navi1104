@@ -58,7 +58,7 @@
 ### Let’s Connect!
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/navanit-krish-k-m-632a0a226/" target="_blank">
+  <a href="www.linkedin.com/in/navikrish04/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:navanitkrishkm@gmail.com">
